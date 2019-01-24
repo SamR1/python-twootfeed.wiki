@@ -1,6 +1,5 @@
 ## Dependencies
 
-- Python 3.6+
 - [Flask](http://flask.pocoo.org/)
 - [Feedgenerator](https://pypi.python.org/pypi/feedgenerator)
 - [Tweepy](https://github.com/tweepy/tweepy) (only tested with the [Twitter Standard API](https://developer.twitter.com/en/docs/tweets/search/overview/standard.html))
