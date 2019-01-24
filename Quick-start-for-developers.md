@@ -1,3 +1,15 @@
+## Requirements
+- Python 3.6+
+- [Flask](http://flask.pocoo.org/)
+- [Feedgenerator](https://pypi.python.org/pypi/feedgenerator)
+- [Tweepy](https://github.com/tweepy/tweepy) (only tested with the [Twitter Standard API](https://developer.twitter.com/en/docs/tweets/search/overview/standard.html))
+- [Mastodon.py](https://github.com/halcy/Mastodon.py)
+- [pytz](https://pypi.python.org/pypi/pytz/)
+- [PyYAML](https://github.com/yaml/pyyaml)
+- [BeautifulSoup](https://pypi.python.org/pypi/beautifulsoup4)
+- [gunicorn](https://gunicorn.org/)
+- API keys Twitter and/or Mastodon 
+
 ## Installation
 
 - Clone this repo :
