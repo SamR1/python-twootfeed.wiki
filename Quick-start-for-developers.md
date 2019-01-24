@@ -1,4 +1,5 @@
-## Requirements
+## Dependencies
+
 - Python 3.6+
 - [Flask](http://flask.pocoo.org/)
 - [Feedgenerator](https://pypi.python.org/pypi/feedgenerator)
@@ -8,7 +9,6 @@
 - [PyYAML](https://github.com/yaml/pyyaml)
 - [BeautifulSoup](https://pypi.python.org/pypi/beautifulsoup4)
 - [gunicorn](https://gunicorn.org/)
-- API keys Twitter and/or Mastodon 
 
 ## Installation
 
