@@ -24,6 +24,7 @@ feed:
 app:
   host: '0.0.0.0'
   port: '8080'
+#  nb_workers: 4 # if not defined, the number is defined by the app
 ```
 
 ### Twitter
@@ -49,3 +50,4 @@ app:
 
 ### App
 * **host** and **port**: host and port used by Gunicorn (WSGI HTTP Server)
+* **nb_workers**: number of workers used by Gunicorn (not mandatory, if not defined, the number is defined by the app)
